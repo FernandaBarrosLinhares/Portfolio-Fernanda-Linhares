@@ -1,0 +1,96 @@
+/* .navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-bottom: 2px solid #00ffcc;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+}
+
+.navbar a {
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+  transform: scale(1.08);
+} */
+/* 
+.menu {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 2px 12px rgba(0, 255, 204, 0.3);
+  justify-content: flex-start;
+}
+
+.menu a {
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #ffffff;
+} */
+
+/* src/components/Menu.css */
+/* src/components/Menu.css */
+
+/* src/components/Menu.css */
+
+.menu {
+  width: 100%;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1.5rem 2.5rem;
+  background-color: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 2px 12px rgba(0, 255, 204, 0.3);
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.4px;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+/* tablet */
+@media (max-width: 1024px) {
+  .menu {
+    gap: 2rem;
+    padding: 1.25rem 2rem;
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .menu {
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .menu a {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,146 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+
+.App {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-image: url("https://www.aeroterra.com/content/dam/esrisites/en-us/home/homepage-what-is-gis-static-dynamic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Container (main) */
+.container {
+  display: flex;
+  flex: 1 1 auto;      /* ocupa o espaço entre menu e footer */
+  margin-top: 72px;    /* altura do menu fixo */
+  margin-bottom: 60px; /* altura do footer fixo */
+  padding: 2rem;
+  color: white;
+  /* overflow-y: auto;    rolagem se necessário */
+}
+
+
+.coluna-esquerda {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  border-right: 2px solid rgba(255, 255, 255, 0.2);
+  padding-right: 1.5rem;
+}
+
+.perfil-foto {
+  margin-top: 40px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00ffcc;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.6);
+}
+
+.coluna-esquerda h1 {
+  font-size: 2.4rem;
+  color: #00ffcc;
+  margin-top: 120px;
+  gap: 1rem;
+}
+
+.contatos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.contatos a {
+  color: #a8dadc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.contatos a:hover {
+  color: #00ffcc;
+}
+
+
+.coluna-direita {
+  width: 70%;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: flex-start;
+}
+
+.coluna-direita h2 {
+  font-size: 1.4rem;
+  color: #00ffcc;
+  margin-bottom: 0.75rem;
+}
+
+.coluna-direita p {
+  max-width: 90%;
+  line-height: 1.7;
+  font-size: 1.15rem;
+  color: #e0e0e0;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 1.5rem;
+  }
+  .coluna-esquerda {
+    width: 35%;
+  }
+  .coluna-direita {
+    width: 65%;
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    overflow: auto;
+  }
+  .coluna-esquerda,
+  .coluna-direita {
+    width: 100%;
+    border-right: none;
+    padding: 1.5rem 1rem;
+  }
+  .perfil-foto {
+    width: 200px;
+    height: 200px;
+  }
+}
